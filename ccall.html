@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="assets/logo.png">
+    <link rel="stylesheet" href="ccallStyle.css">
+    <title>Condorm Call</title>
+
+</head>
+<body>
+   <header>
+    <img src="assets/condo_call_logo.png" alt="CONDO-Call Logo" width="75">
+    <h1>CONDO-Call</h1>
+</header>
+
+     <section>
+    <h2>Bedroom</h2>
+    <div class="room-container">
+
+    <div class="room">
+        <span>Room 101</span>
+        <button onclick="callRoom('Room 101')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 102</span>
+        <button onclick="callRoom('Room 102')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 103</span>
+        <button onclick="callRoom('Room 103')">Call</button>
+    </div>
+
+</div>
+
+
+<h2>Studio Type</h2>
+<div class="room-container">
+    <div class="room">
+        <span>Room 201</span>
+        <button onclick="callRoom('Room 201')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 202</span>
+        <button onclick="callRoom('Room 202')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 203</span>
+        <button onclick="callRoom('Room 203')">Call</button>
+    </div>
+</div>
+
+<h2>Loft Type</h2>
+<div class="room-container">
+    <div class="room">
+        <span>Room 301</span>
+        <button onclick="callRoom('Room 301')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 302</span>
+        <button onclick="callRoom('Room 302')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 303</span>
+        <button onclick="callRoom('Room 303')">Call</button>
+    </div>
+</div>
+
+<h2>Bi-Level Type</h2>
+<div class="room-container">
+    <div class="room">
+        <span>Room 401</span>
+        <button onclick="callRoom('Room 401')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 402</span>
+        <button onclick="callRoom('Room 402')">Call</button>
+    </div>
+
+    <div class="room">
+        <span>Room 403</span>
+        <button onclick="callRoom('Room 403')">Call</button>
+    </div>
+</div>
+
+
+</section>
+
+<script>
+function callRoom(room){
+    alert("Calling " + room + "...");
+}
+</script>
+
+<br>
+
+<section>
+    <h2>Hotlines</h2>
+    <div class="hotline-container">
+
+    <div class="hotline">
+        <div class="hotline-info">
+        <h3>Emergency Hotline</h3>
+        <p>911</p>
+        </div> 
+        <button onclick="callHotline('Emergency Hotline')">Call</button>
+    </div>
+ 
+    <div class="hotline">
+        <div class="hotline-info">
+        <h3>Management Hotline</h3>
+        <p>0912-345-6789</p>
+        </div> 
+        <button onclick="callHotline('Management Hotline')">Call</button>
+    </div>
+   
+    <div class="hotline">
+        <div class="hotline-info">
+        <h3>Philippine National Police (PNP)</h3>
+        <p>9-117</p>
+    </div>
+        <button onclick="callHotline('Philippine National Police (PNP)')">Call</button>
+    </div>
+ 
+    <div class="hotline">
+        <div class="hotline-info">
+        <h3>Bureau of Fire Protection(BFP)</h3>
+        <p>(02) 8426-0219</p>
+    </div>
+        <button onclick="callHotline('Bureau of Fire Protection(BFP)')">Call</button>
+    </div>
+ 
+
+</section>
+    
+<script>
+function callHotline(hotline){
+    alert("Calling " + hotline + "...");
+}
+</script>
+
+<br><br><br>
+
+    <footer>
+        <p>Copyright &copy; 2026 CONDORM. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

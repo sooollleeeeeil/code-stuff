@@ -1,0 +1,120 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #fdfdfd;
+    margin: 0;
+    color: #333;
+}
+
+/* --- Header (Preserved) --- */
+header {
+    background-color: #0a4d33;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    color: #d4af37;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-title {
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 1.5rem;
+    margin-left: 15px;
+}
+
+/* --- Content Layout --- */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.welcome-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.welcome-text {
+    color: #0a4d33;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.sub-text {
+    color: #757575;
+    font-size: 1.1rem;
+    margin-top: 8px;
+}
+
+/* --- 2x2 Grid System --- */
+.card-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 280px); /* Exactly 2 columns */
+    grid-template-rows: repeat(2, 280px);    /* Exactly 2 rows */
+    gap: 30px; 
+    margin-bottom: 50px;
+}
+
+/* --- Modern Card Design --- */
+.room-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    text-decoration: none;
+    background-color: #f0f0f0;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Room Images (Update paths as needed) */
+.bedroom { background-image: url('assets/one_bedroom.jpg'); }
+.bi-level { background-image: url('assets/bi_level.jpg'); }
+.studio { background-image: url('assets/studio.png'); }
+.loft { background-image: url('assets/loft.jpg'); }
+
+/* Glassmorphism Overlay */
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    
+    transition: all 0.4s ease;
+}
+
+.card-label {
+    color: white;
+    margin: 20px;
+    padding: 12px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.card-wrapper:hover {
+    
+    transform scale(scale 1.1);
+    transition: transform 0.5s ease;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+
+

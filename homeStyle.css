@@ -1,0 +1,129 @@
+:root {
+  --emerald-green: #0a4d33;
+  --text-gray: #757575;
+  --bg-light: #f9f9f9;
+  --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: var(--emerald-green);
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  color: #d4af37;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 12px;
+  color: white;
+  font-weight: bold;
+}
+
+.header-title {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 1.2rem;
+}
+
+.welcome-section {
+  padding: 40px 25px 10px 25px;
+}
+
+.welcome-text {
+  color: var(--emerald-green);
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.welcome-user-text {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  margin-top: 5px;
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  flex-grow: 1;
+}
+
+.top-row {
+  display: flex;
+  gap: 15px;
+}
+
+.bottom-row {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  border-radius: 20px;
+  flex: 1;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.bottom-row .card {
+  max-width: calc(33.33% - 10px); 
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+.card:active {
+  transform: scale(0.99);
+}
+
+.icon-placeholder {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #eee;
+  background-color: #fafafa;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.card-label {
+  color: var(--emerald-green);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+footer {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}

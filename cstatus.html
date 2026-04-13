@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="assets/logo.png">
+    <link rel="stylesheet" href="cstatusStyle.css">
+    <title>CONDO-Status</title>
+</head>
+<body>
+    <header>
+        <h1><img src="assets/condo_status_logo.png" alt="CONDO-Status Logo" width="75px">CONDO-Status</h1>
+    </header>
+
+    <section class="bedroom">
+        <h2>1-Bedroom Type</h2>
+        <div class="roomOne">
+            <img src="assets/open_door.png" alt="Opened Green Door" width="150px">
+            <h3><strong>Room 101</strong></h3>
+            <button class="info-btn" data-room="101">Check Status</button>
+        </div>
+        <div class="roomTwo">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 102</strong></h3>
+            <button class="info-btn" data-room="102">Check Status</button>
+        </div>
+        <div class="roomThree">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 103</strong></h3>
+            <button class="info-btn" data-room="103">Check Status</button>
+        </div>
+    </section>
+
+    <section class="studio">
+        <h2>Studio Type</h2>
+        <div class="roomOne">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 201</strong></h3>
+            <button class="info-btn" data-room="201">Check Status</button>
+        </div>
+        <div class="roomTwo">
+            <img src="assets/open_door.png" alt="Opened Green Door" width="150px">
+            <h3><strong>Room 202</strong></h3>
+            <button class="info-btn" data-room="202">Check Status</button>
+        </div>
+        <div class="roomThree">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 203</strong></h3>
+            <button class="info-btn" data-room="203">Check Status</button>
+        </div>
+    </section>
+
+    <section class="loft">
+        <h2>Loft Type</h2>
+        <div class="roomOne">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 301</strong></h3>
+            <button class="info-btn" data-room="301">Check Status</button>
+        </div>
+        <div class="roomTwo">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 302</strong></h3>
+            <button class="info-btn" data-room="302">Check Status</button>
+        </div>
+        <div class="roomThree">
+            <img src="assets/closed_door.png" alt="Closed Red Door" width="150px">
+            <h3><strong>Room 303</strong></h3>
+            <button class="info-btn" data-room="303">Check Status</button>
+        </div>
+    </section>
+
+    <section class="biLevel">
+        <h2>Bi-Level Type</h2>
+        <div class="roomOne">
+            <img src="assets/open_door.png" alt="Opened Green Door" width="150px">
+            <h3><strong>Room 401</strong></h3>
+            <button class="info-btn" data-room="401">Check Status</button>
+        </div>
+        <div class="roomTwo">
+            <img src="assets/open_door.png" alt="Opened Green Door" width="150px">
+            <h3><strong>Room 402</strong></h3>
+            <button class="info-btn" data-room="402">Check Status</button>
+        </div>
+        <div class="roomThree">
+            <img src="assets/open_door.png" alt="Opened Green Door" width="150px">
+            <h3><strong>Room 403</strong></h3>
+            <button class="info-btn" data-room="403">Check Status</button>
+        </div>
+    </section>
+    
+    <div id="info-modal" class="modal">
+    <div class="info-content">
+    
+    <div class="modal-header">
+    <span class="close">&times;</span>
+    <h1 id="room-title">ROOM X0X</h1>
+    </div>
+    
+    <div class="modal-body">
+    <h2>Room Information:</h2>
+    <p>
+    <b>Availability: </b><span id="availability"></span><br>
+    <b>Resident/s: </b><span id="resident"></span><br>
+    <b>Date of Availment: </b><span id="date"></span><br>
+    </p>
+    <h2>Room Status:</h2>
+    <p>
+    <b>No. of People Currently Inside: </b><span id="people"></span><br>
+    <b>Room Status: </b><span id="status"></span><br>
+    <b>Type of Residence: </b><span id="type"></span><br>
+    <b>Notes: </b><span id="notes"></span><br>
+    </p>
+    <br>
+    <button class="ringDeli" onclick="ringring()">Ring for Delivery!</button>
+    </div>
+    </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <footer>
+        <p>Copyright &copy; 2026 CONDORM. All rights reserved.</p>
+    </footer>
+
+    <script src="cstatusScript.js" defer></script>
+</body>
+</html>

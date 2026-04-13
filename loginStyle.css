@@ -1,0 +1,72 @@
+
+* {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 12px
+}
+
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: ArMontserratial, MontserratCrimson Text;
+    background-image: url("assets/login_bg.png");
+    background-size: cover; 
+    background-attachment: fixed;";
+    font-style: italic;
+    padding: 20px;
+    border: 3px solid gold;
+}
+.logo {
+    width: 200px;
+    margin-bottom: 10px;
+}
+
+/* Welcome */
+h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+/* login */
+.card {
+    background-color: white;
+    width: 400px;          
+    padding: 20px;   
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.836);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #5e81ed;  
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-style: italic;
+}
+
+button:hover {
+    background-color: #2e59d9;
+}
